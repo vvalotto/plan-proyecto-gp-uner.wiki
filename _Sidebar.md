@@ -1,7 +1,7 @@
 ## Plan de Proyecto
 
 - [[Home]]
-- [[Plan de Proyecto|PlanMaestro]]
+- [[Plan de Proyecto|PlandeProyecto]]
 
 ## 00 - Caso y Equipo
 - [[Caso de Estudio|00CasodeEstudio]]
