@@ -14,7 +14,7 @@
 
 ## 02 - WBS y Estimaciones (E2)
 - [[Estructura de Desglose de Trabajo|02WBS]]
-- [[Cronograma|02Cronograma]
+- [[Cronograma|02Cronograma]]
 - [[Red de Tareas|02ReddeTareas]]
 - [[Estimación Deplhi|02Delphi]]
 
