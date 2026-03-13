@@ -25,10 +25,10 @@
 ## 04 - Riesgos (E4)
 - [[Gestión de Riesgos|04RegistroRiesgos]]
 - [[Matriz de Exposición|04MatrizExposicion]]
-- [[Plan de Respuesta|04PlanRespuest]]
+- [[Plan de Respuesta|04PlanRespuesta]]
 
 ## 05 - Comunicaciones (E5)
-- [[Plan de Comunicaciones|05PlanComunicacione]]
+- [[Plan de Comunicaciones|05PlanComunicaciones]]
 - [[Gestión de Cambios|05GestionCambios]]
 
 ## 06 - PechaKucha (EF)
