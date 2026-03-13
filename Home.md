@@ -18,7 +18,7 @@ La documentación está organizada en carpetas que se corresponden con las **5 e
 1. Crear un repositorio propio a partir de este template (botón **Use this template** en GitHub).
 2. Habilitar la **Wiki** del repositorio (Settings → Features → Wiki).
 3. Agregar el secret `WIKI_TOKEN` con un Personal Access Token (PAT) con permisos `repo` y `wiki` (Settings → Secrets → Actions).
-4. Completar los datos del grupo en [`docs/00-caso-y-equipo/equipo.md`](docs/00-caso-y-equipo/equipo.md).
+4. Completar los datos del grupo en [[Equipo|00Equipo]].
 5. Trabajar sobre cada carpeta según el cronograma del TP.
 6. Al hacer `push` a `main`, la wiki se actualiza automáticamente.
 
